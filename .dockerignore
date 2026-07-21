@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.git/
+.agents/
+.codex*/
+*.pptx
+*.pdf
+*.zip
+*.pyc
+dataset/
+model/
+report/*.png
+report/*.md
+report/*.txt
+report/*.pptx
+!report/ppt_graphs/
+!report/ppt_graphs/*.png

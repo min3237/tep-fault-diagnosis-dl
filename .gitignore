@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local agent and temporary files
+.agents/
+.codex/
+.codex_tmp_unzip/
+*.inspect.ndjson
+
+# Dataset is distributed separately
+dataset/
+*.csv
+
+# Large tuning checkpoints; JSON trial summaries remain versioned
+tuner/**/checkpoint*
+tuner/**/*.h5
+
+# Local deployment details and duplicate export bundles
+STREAMLIT_DL_DEPLOY.md
+안민영_딥러닝프로젝트/
+안민영_딥러닝프로젝트.zip
+
+# Local logs and secrets
+*.log
+.env
+.env.*
+!.env.example
